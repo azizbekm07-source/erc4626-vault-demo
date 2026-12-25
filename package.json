@@ -1,0 +1,1 @@
+{"name":"local-vault-demo","private":true,"scripts":{"test":"node run.cjs"},"dependencies":{"@openzeppelin/contracts":"5.4.0","ethers":"6.15.0","hardhat":"2.26.3","solc":"0.8.28"}}

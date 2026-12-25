@@ -1,0 +1,26 @@
+
+> test
+> node run.cjs
+
+Local EVM 31337 | solc 0.8.28+commit.7893614a.Emscripten.clang
+PASS 1 Asset, decimals and empty vault
+PASS 2 Initial deposit at par
+PASS 3 Only operator can allocate
+PASS 4 Allocation preserves NAV and clears approval
+PASS 5 Simulated strategy gain accrues to shares
+Alice deposited 1000 | simulated gain 100 | Bob deposited 550 for 500.0 shares
+PASS 6 Later depositor pays updated share price
+PASS 7 Unapproved withdrawal rejected
+PASS 8 Withdrawal sources shortfall from strategy
+PASS 9 Simulated loss reduces NAV
+PASS 10 Pause permission
+PASS 11 Pause blocks deposits, mint and allocation
+PASS 12 Redemption remains open while paused
+PASS 13 Emergency recall and repeat recall
+PASS 14 Resume and mint with preview rounding
+PASS 15 Delegated redemption spends share allowance
+PASS 16 Full exit and conservation of test tokens
+Final balances | Alice 2082.352939 Bob 1967.647059 rounding residue 0.000002
+PASS 17 Two-step operator transfer
+PASS 18 60 deterministic local operations with share and token accounting after each step
+18 checks passed. Local test tokens only.
